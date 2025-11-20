@@ -1,0 +1,11 @@
+## Interface: 11200
+## Title: SimpleCooldownNumbers
+## Notes: Cooldown numbers with color & scale options.
+## Author: audioXtreme
+## Version: 1.0
+## DefaultState: Enabled
+
+##config.lua
+##core.lua
+##gui.lua
+SimpleCooldownNumbers.lua
